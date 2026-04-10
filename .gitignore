@@ -1,8 +1,13 @@
 .vscode/
-.devcontainer/
 .claude/
 
 # Ignore crazyswarm2_ws build artifacts, keep src
 crazyswarm2_ws/*
 !crazyswarm2_ws/src/
 *.csv
+
+# Build artifacts
+crazyflie-firmware/build/
+cache/
+*.pyc
+__pycache__/crazyswarm2_ws/src/log/
